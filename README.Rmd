@@ -93,7 +93,7 @@ You must have a **cpp** compiler. Follow the instructions from [Section 1.3. by 
 
 You can install the **StealLikeBayes** package by running:
 ``` r
-install_packages("StealLikeBayes")
+install.packages("StealLikeBayes")
 ```
 
 You can install the developer's version of **StealLikeBayes** from its [GitHub repository](https://github.com/bsvars/StealLikeBayes) by running:
